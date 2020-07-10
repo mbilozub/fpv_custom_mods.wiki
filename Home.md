@@ -5,5 +5,5 @@
 ----
 # How to activate warning messages for your DJI goggles.
 
-* EmuFlight
+* [EmuFlight](https://github.com/mbilozub/fpv_custom_builds/wiki/DJI-warning-EmuFlight)
 * BetaFlight

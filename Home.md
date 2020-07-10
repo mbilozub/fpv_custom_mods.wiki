@@ -1,1 +1,5 @@
-Welcome to the fpv_custom_builds wiki!
+#### WARNING
+###### By downloading, installing, or flashing this FC firmware you acknowledge that you do so at your own risk and loss.
+#### ⚠️ Always save dump & diff all settings for your FC before flashing.
+
+# How to activate warning messages for your DJI goggles.

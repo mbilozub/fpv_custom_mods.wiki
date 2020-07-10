@@ -5,4 +5,5 @@
 ----
 # How to activate warning messages for your DJI goggles.
 
-EmuFlight, betaflight
+* EmuFlight
+* BetaFlight

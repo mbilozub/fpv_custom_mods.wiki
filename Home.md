@@ -3,4 +3,6 @@
 #### ⚠️ Always save dump & diff all settings for your FC before flashing.
 
 ----
-# How to activate warning messages for your DJI goggles -> EmuFlight, betaflight
+# How to activate warning messages for your DJI goggles.
+
+EmuFlight, betaflight

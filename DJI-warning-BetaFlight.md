@@ -11,7 +11,7 @@ How to flash:
 How to enable:
 - go to OSD tab
 - enable checkboxes for Warnings and Craft Name
-- enable unknown1 checkbox in warnings box (https://take.ms/Lxnv8)
+- enable Unknown1 checkbox in warnings box (https://take.ms/Lxnv8)
  
 ---
 

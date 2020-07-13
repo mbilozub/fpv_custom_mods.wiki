@@ -17,3 +17,5 @@ How to enable:
 ---
 
 ### This will not work if a USB cable is connected. To check if everything is working properly, disconnect the USB and reconnect the battery.
+
+###### About version 4.3 - the changes are all the same, but the version has not been tested on real FC.

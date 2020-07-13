@@ -1,8 +1,10 @@
 #### BetaFlight
 [![ScreenShot](https://github.com/betaflight/betaflight/raw/master/docs/assets/images/bf_logo.png)](https://github.com/betaflight/betaflight)
 
+For [Unified Targets](https://github.com/betaflight/betaflight/wiki/Unified-Targets) only.
+
 How to flash:
-- download firmware (STM32F405, STM32F411 or STM32F745)
+- download firmware (STM32F405, STM32F411, STM32F745 or STM32F7X2)
 - unzip, flash
 - select your board from list, connect and apply custom default settings
 - apply your custom settings

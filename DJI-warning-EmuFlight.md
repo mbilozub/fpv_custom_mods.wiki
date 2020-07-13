@@ -5,7 +5,7 @@
 - download firmware for your board, flash
 - apply your custom settings
 
-How to enable:
+### How to enable:
 - in CLI tab enter this commands
     ```
     set osd_warn_dji = ON

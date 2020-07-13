@@ -2,7 +2,7 @@
 [![ScreenShot](https://github.com/emuflight/EmuFlight/raw/master/docs/assets/images/EmuFlight.png)](https://github.com/emuflight/EmuFlight)
 
 ### How to flash:
-- download firmware for your board, flash
+- [download](https://github.com/mbilozub/fpv_custom_mods/tree/master/mods/dji-warning/EmuFlight) firmware for your board, flash
 - apply your custom settings
 
 ### How to enable:

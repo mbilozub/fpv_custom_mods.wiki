@@ -11,7 +11,7 @@ For [Unified Targets](https://github.com/betaflight/betaflight/wiki/Unified-Targ
 ### How to enable:
 - go to OSD tab
 - enable checkboxes for Warnings and Craft Name
-- enable Unknown1 checkbox in warnings box (https://take.ms/Lxnv8)
+- enable Unknown1 checkbox in warnings box (https://take.ms/Lxnv8) or ```set osd_warn_dji = ON``` from CLI
  
 ---
 

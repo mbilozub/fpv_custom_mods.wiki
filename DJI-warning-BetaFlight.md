@@ -1,14 +1,14 @@
-#### BetaFlight
+# BetaFlight
 [![ScreenShot](https://github.com/betaflight/betaflight/raw/master/docs/assets/images/bf_logo.png)](https://github.com/betaflight/betaflight)
 
 For [Unified Targets](https://github.com/betaflight/betaflight/wiki/Unified-Targets) only.
 
-How to flash:
+### How to flash:
 - download firmware (STM32F405, STM32F411, STM32F745 or STM32F7X2), flash
 - select your board from list, connect and apply custom default settings
 - apply your custom settings
 
-How to enable:
+### How to enable:
 - go to OSD tab
 - enable checkboxes for Warnings and Craft Name
 - enable Unknown1 checkbox in warnings box (https://take.ms/Lxnv8)

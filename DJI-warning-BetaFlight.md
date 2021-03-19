@@ -15,6 +15,6 @@ For [Unified Targets](https://github.com/betaflight/betaflight/wiki/Unified-Targ
  
 ---
 
-### This will not work if a USB cable is connected. To check if everything is working properly, disconnect the USB and reconnect the battery.
+### This will not work if a USB cable is connected. To check if everything is working properly, disconnect the USB and reconnect the battery. - Note! Disabled from version 4.2.8.
 
 ###### About version 4.3 - the changes are all the same, but the version has not been tested on real FC.
